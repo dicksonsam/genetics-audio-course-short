@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Genetics by Ear: Short Course</title>
+    <link>https://dicksonsam.github.io/genetics-audio-course-short/</link>
+    <description>A three-hour audio course in genetics for a curious adult: 26 episodes of about seven minutes, ordered for understanding rather than by history. It covers the same ground as the six-hour Genetics by Ear in less depth. It starts with DNA and how genes are read, moves through inheritance, gene regulation and genome technology, and ends with epigenetics, the Yamanaka factors and partial reprogramming.</description>
+    <language>en-gb</language>
+    <atom:link href="https://dicksonsam.github.io/genetics-audio-course-short/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Genetics by Ear</itunes:author>
+    <itunes:subtitle>The same course from DNA to epigenetic reprogramming, in half the time</itunes:subtitle>
+    <itunes:summary>A three-hour audio course in genetics for a curious adult: 26 episodes of about seven minutes, ordered for understanding rather than by history. It covers the same ground as the six-hour Genetics by Ear in less depth. It starts with DNA and how genes are read, moves through inheritance, gene regulation and genome technology, and ends with epigenetics, the Yamanaka factors and partial reprogramming.</itunes:summary>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://dicksonsam.github.io/genetics-audio-course-short/cover.png" />
+    <itunes:category text="Science">
+      <itunes:category text="Life Sciences" />
+    </itunes:category>
+    <item>
+      <title>1. Same genome, different cells</title>
+      <description>Part 1: The molecular basics. The question that organises the course: every cell carries the same DNA, so why are cells so different? Plus what a genome, a gene and a protein are, and a map of the six parts.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/01-same-genome-different-cells.m4a" length="2530013" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/same-genome-different-cells</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>416</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2. DNA: the molecule</title>
+      <description>Part 1: The molecular basics. What DNA is made of, how the two strands pair, why that makes it copyable, and how three billion base pairs are organised into chromosomes.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/02-dna-the-molecule.m4a" length="2612314" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/dna-the-molecule</guid>
+      <pubDate>Sun, 13 Dec 2026 00:01:00 +0000</pubDate>
+      <itunes:duration>429</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>3. Copying DNA</title>
+      <description>Part 1: The molecular basics. How a cell replicates its genome before dividing: the enzymes involved, why one strand is copied in pieces, how errors are caught, and the problem at chromosome ends.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/03-copying-dna.m4a" length="2620655" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/copying-dna</guid>
+      <pubDate>Sun, 13 Dec 2026 00:02:00 +0000</pubDate>
+      <itunes:duration>430</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>4. Reading a gene: transcription</title>
+      <description>Part 1: The molecular basics. How a gene is copied into RNA: promoters, RNA polymerase, and the capping, splicing and tailing that turn a raw transcript into messenger RNA.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/04-transcription.m4a" length="2584177" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/transcription</guid>
+      <pubDate>Sun, 13 Dec 2026 00:03:00 +0000</pubDate>
+      <itunes:duration>426</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>5. Building a protein: translation</title>
+      <description>Part 1: The molecular basics. The genetic code, transfer RNA and the ribosome: how a sequence of bases becomes a chain of amino acids, and what proteins then do.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/05-translation.m4a" length="2834842" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/translation</guid>
+      <pubDate>Sun, 13 Dec 2026 00:04:00 +0000</pubDate>
+      <itunes:duration>465</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>6. What a gene is, and what the rest of the genome does</title>
+      <description>Part 1: The molecular basics. Exons, introns and alternative splicing, genes that never make protein, and the 98 percent of the genome that is not coding sequence.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/06-what-a-gene-is.m4a" length="2717554" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/what-a-gene-is</guid>
+      <pubDate>Sun, 13 Dec 2026 00:05:00 +0000</pubDate>
+      <itunes:duration>446</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>7. Mutations</title>
+      <description>Part 2: Variation and inheritance. The kinds of change DNA undergoes, what causes them, how cells repair damage, and why most mutations do nothing while a few matter a great deal.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/07-mutations.m4a" length="2752995" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/mutations</guid>
+      <pubDate>Sun, 13 Dec 2026 00:06:00 +0000</pubDate>
+      <itunes:duration>452</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>8. Chromosomes, mitosis and meiosis</title>
+      <description>Part 2: Variation and inheritance. How chromosomes are shared out when body cells divide, and how meiosis halves and shuffles the genome to make eggs and sperm.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/08-chromosomes-mitosis-meiosis.m4a" length="2773124" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/chromosomes-mitosis-meiosis</guid>
+      <pubDate>Sun, 13 Dec 2026 00:07:00 +0000</pubDate>
+      <itunes:duration>455</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>9. Inheritance patterns</title>
+      <description>Part 2: Variation and inheritance. Alleles, dominant and recessive explained at the level of molecules, sex-linked and mitochondrial inheritance, and why the same variant can affect people differently.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/09-inheritance-patterns.m4a" length="2719955" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/inheritance-patterns</guid>
+      <pubDate>Sun, 13 Dec 2026 00:08:00 +0000</pubDate>
+      <itunes:duration>446</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>10. Complex traits</title>
+      <description>Part 2: Variation and inheritance. Most traits depend on thousands of variants plus environment. What genome-wide association studies find, what polygenic scores can do, and what heritability does and does not mean.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/10-complex-traits.m4a" length="2660542" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/complex-traits</guid>
+      <pubDate>Sun, 13 Dec 2026 00:09:00 +0000</pubDate>
+      <itunes:duration>436</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11. Populations and evolution</title>
+      <description>Part 2: Variation and inheritance. How allele frequencies change through mutation, selection, drift and migration, and what human genetic variation shows about our history.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/11-populations-and-evolution.m4a" length="2786888" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/populations-and-evolution</guid>
+      <pubDate>Sun, 13 Dec 2026 00:10:00 +0000</pubDate>
+      <itunes:duration>457</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12. Gene switches: lessons from bacteria</title>
+      <description>Part 3: Gene regulation. The lac operon as the simplest worked example of gene control, and the general principles it established.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/12-gene-switches-in-bacteria.m4a" length="2655806" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/gene-switches-in-bacteria</guid>
+      <pubDate>Sun, 13 Dec 2026 00:11:00 +0000</pubDate>
+      <itunes:duration>436</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>13. Enhancers and transcription factors</title>
+      <description>Part 3: Gene regulation. How human genes are controlled: transcription factors, promoters, distant enhancers, DNA looping and combinatorial control.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/13-enhancers-and-transcription-factors.m4a" length="2685052" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/enhancers-and-transcription-factors</guid>
+      <pubDate>Sun, 13 Dec 2026 00:12:00 +0000</pubDate>
+      <itunes:duration>439</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>14. From one cell to a body</title>
+      <description>Part 3: Gene regulation. How a fertilised egg produces hundreds of cell types: signals, cascades of transcription factors, master regulators, and networks that lock a cell's identity in place.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/14-development.m4a" length="2486820" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/development</guid>
+      <pubDate>Sun, 13 Dec 2026 00:13:00 +0000</pubDate>
+      <itunes:duration>408</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>15. Control after transcription</title>
+      <description>Part 3: Gene regulation. MicroRNAs, RNA interference, long noncoding RNAs, and the control of splicing, translation and protein lifetime.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/15-rna-level-control.m4a" length="2742992" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/rna-level-control</guid>
+      <pubDate>Sun, 13 Dec 2026 00:14:00 +0000</pubDate>
+      <itunes:duration>450</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>16. Reading genomes</title>
+      <description>Part 4: Reading and writing genomes. How DNA sequencing works, from the Human Genome Project to cheap whole genomes and single cells, and how it is used in medicine.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/16-reading-genomes.m4a" length="2545002" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/reading-genomes</guid>
+      <pubDate>Sun, 13 Dec 2026 00:15:00 +0000</pubDate>
+      <itunes:duration>418</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>17. Writing genomes: CRISPR and gene therapy</title>
+      <description>Part 4: Reading and writing genomes. Recombinant DNA, viral vectors, CRISPR, base and prime editing, the first approved gene-editing medicine, and the question of editing embryos.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/17-writing-genomes.m4a" length="2718706" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/writing-genomes</guid>
+      <pubDate>Sun, 13 Dec 2026 00:16:00 +0000</pubDate>
+      <itunes:duration>445</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>18. What epigenetics is</title>
+      <description>Part 5: Epigenetics. Back to the opening question. Chromatin, nucleosomes, open and closed DNA, and a careful definition of epigenetics and what it is not.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/18-what-epigenetics-is.m4a" length="2597192" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/what-epigenetics-is</guid>
+      <pubDate>Sun, 13 Dec 2026 00:17:00 +0000</pubDate>
+      <itunes:duration>426</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>19. DNA methylation</title>
+      <description>Part 5: Epigenetics. The methyl mark on cytosine: where it sits, how it silences genes, how it is copied when a cell divides, and how it is removed.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/19-dna-methylation.m4a" length="2761396" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/dna-methylation</guid>
+      <pubDate>Sun, 13 Dec 2026 00:18:00 +0000</pubDate>
+      <itunes:duration>453</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20. Histone marks and chromatin states</title>
+      <description>Part 5: Epigenetics. Acetylation and methylation of histones, the writers, readers and erasers, Polycomb, heterochromatin, and how these states persist.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/20-histone-marks-and-chromatin-states.m4a" length="2969218" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/histone-marks-and-chromatin-states</guid>
+      <pubDate>Sun, 13 Dec 2026 00:19:00 +0000</pubDate>
+      <itunes:duration>485</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21. Epigenetic memory at work</title>
+      <description>Part 5: Epigenetics. Three worked examples: X-chromosome inactivation, genomic imprinting, and the silencing of transposons.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/21-epigenetic-memory-at-work.m4a" length="2722323" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/epigenetic-memory-at-work</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:00 +0000</pubDate>
+      <itunes:duration>446</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22. Environment, inheritance and the limits of epigenetics</title>
+      <description>Part 5: Epigenetics. What the environment can change in the epigenome, what the evidence says about passing marks to descendants, and how to tell findings from hype.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/22-environment-and-inheritance.m4a" length="2654803" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/environment-and-inheritance</guid>
+      <pubDate>Sun, 13 Dec 2026 00:21:00 +0000</pubDate>
+      <itunes:duration>435</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23. Natural reprogramming</title>
+      <description>Part 6: Reprogramming. How epigenetic marks are erased and rebuilt in the early embryo and the germline, and what cloning proved about the genome of a specialised cell.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/23-natural-reprogramming.m4a" length="2714024" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/natural-reprogramming</guid>
+      <pubDate>Sun, 13 Dec 2026 00:22:00 +0000</pubDate>
+      <itunes:duration>444</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24. Induced pluripotency: the Yamanaka factors</title>
+      <description>Part 6: Reprogramming. How four transcription factors turn an adult cell back into a pluripotent stem cell, how the process works, and what induced pluripotent stem cells are used for.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/24-yamanaka-factors.m4a" length="2768700" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/yamanaka-factors</guid>
+      <pubDate>Sun, 13 Dec 2026 00:23:00 +0000</pubDate>
+      <itunes:duration>453</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25. Ageing and the epigenome</title>
+      <description>Part 6: Reprogramming. How the epigenome changes with age, how epigenetic clocks work and what they may be measuring, and the competing explanations.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/25-ageing-and-the-epigenome.m4a" length="2817728" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/ageing-and-the-epigenome</guid>
+      <pubDate>Sun, 13 Dec 2026 00:24:00 +0000</pubDate>
+      <itunes:duration>462</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26. Partial reprogramming and what comes next</title>
+      <description>Part 6: Reprogramming. Using the Yamanaka factors briefly to reset cellular age without erasing identity: the evidence, the risks, the companies and trials, and a summary of the whole course.</description>
+      <enclosure url="https://dicksonsam.github.io/genetics-audio-course-short/audio/26-partial-reprogramming.m4a" length="2776063" type="audio/x-m4a" />
+      <guid isPermaLink="false">https://dicksonsam.github.io/genetics-audio-course-short/episode/partial-reprogramming</guid>
+      <pubDate>Sun, 13 Dec 2026 00:25:00 +0000</pubDate>
+      <itunes:duration>455</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

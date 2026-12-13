@@ -1,0 +1,14 @@
+{
+  "name": "Genetics by Ear: Short Course",
+  "short_name": "Genetics Short",
+  "description": "A three-hour audio course from DNA to epigenetic reprogramming",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d1631",
+  "theme_color": "#1d1631",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

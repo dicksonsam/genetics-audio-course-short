@@ -1,0 +1,268 @@
+{
+ "title": "Genetics by Ear: Short Course",
+ "subtitle": "The same course from DNA to epigenetic reprogramming, in half the time",
+ "description": "A three-hour audio course in genetics for a curious adult: 26 episodes of about seven minutes, ordered for understanding rather than by history. It covers the same ground as the six-hour Genetics by Ear in less depth. It starts with DNA and how genes are read, moves through inheritance, gene regulation and genome technology, and ends with epigenetics, the Yamanaka factors and partial reprogramming.",
+ "feed": "https://dicksonsam.github.io/genetics-audio-course-short/feed.xml",
+ "parts": [
+  {
+   "number": 1,
+   "title": "The molecular basics"
+  },
+  {
+   "number": 2,
+   "title": "Variation and inheritance"
+  },
+  {
+   "number": 3,
+   "title": "Gene regulation"
+  },
+  {
+   "number": 4,
+   "title": "Reading and writing genomes"
+  },
+  {
+   "number": 5,
+   "title": "Epigenetics"
+  },
+  {
+   "number": 6,
+   "title": "Reprogramming"
+  }
+ ],
+ "episodes": [
+  {
+   "number": 1,
+   "part": 1,
+   "title": "Same genome, different cells",
+   "description": "The question that organises the course: every cell carries the same DNA, so why are cells so different? Plus what a genome, a gene and a protein are, and a map of the six parts.",
+   "audio": "audio/01-same-genome-different-cells.m4a?v=85a5389a",
+   "seconds": 416.275,
+   "transcript": "transcripts/01-same-genome-different-cells.html"
+  },
+  {
+   "number": 2,
+   "part": 1,
+   "title": "DNA: the molecule",
+   "description": "What DNA is made of, how the two strands pair, why that makes it copyable, and how three billion base pairs are organised into chromosomes.",
+   "audio": "audio/02-dna-the-molecule.m4a?v=e2560fd3",
+   "seconds": 429.3,
+   "transcript": "transcripts/02-dna-the-molecule.html"
+  },
+  {
+   "number": 3,
+   "part": 1,
+   "title": "Copying DNA",
+   "description": "How a cell replicates its genome before dividing: the enzymes involved, why one strand is copied in pieces, how errors are caught, and the problem at chromosome ends.",
+   "audio": "audio/03-copying-dna.m4a?v=ef8711cc",
+   "seconds": 430.275,
+   "transcript": "transcripts/03-copying-dna.html"
+  },
+  {
+   "number": 4,
+   "part": 1,
+   "title": "Reading a gene: transcription",
+   "description": "How a gene is copied into RNA: promoters, RNA polymerase, and the capping, splicing and tailing that turn a raw transcript into messenger RNA.",
+   "audio": "audio/04-transcription.m4a?v=d2d72983",
+   "seconds": 425.65,
+   "transcript": "transcripts/04-transcription.html"
+  },
+  {
+   "number": 5,
+   "part": 1,
+   "title": "Building a protein: translation",
+   "description": "The genetic code, transfer RNA and the ribosome: how a sequence of bases becomes a chain of amino acids, and what proteins then do.",
+   "audio": "audio/05-translation.m4a?v=bd280b6b",
+   "seconds": 464.725,
+   "transcript": "transcripts/05-translation.html"
+  },
+  {
+   "number": 6,
+   "part": 1,
+   "title": "What a gene is, and what the rest of the genome does",
+   "description": "Exons, introns and alternative splicing, genes that never make protein, and the 98 percent of the genome that is not coding sequence.",
+   "audio": "audio/06-what-a-gene-is.m4a?v=007611fb",
+   "seconds": 446.35,
+   "transcript": "transcripts/06-what-a-gene-is.html"
+  },
+  {
+   "number": 7,
+   "part": 2,
+   "title": "Mutations",
+   "description": "The kinds of change DNA undergoes, what causes them, how cells repair damage, and why most mutations do nothing while a few matter a great deal.",
+   "audio": "audio/07-mutations.m4a?v=4cf06f86",
+   "seconds": 451.525,
+   "transcript": "transcripts/07-mutations.html"
+  },
+  {
+   "number": 8,
+   "part": 2,
+   "title": "Chromosomes, mitosis and meiosis",
+   "description": "How chromosomes are shared out when body cells divide, and how meiosis halves and shuffles the genome to make eggs and sperm.",
+   "audio": "audio/08-chromosomes-mitosis-meiosis.m4a?v=b11abd53",
+   "seconds": 455.0,
+   "transcript": "transcripts/08-chromosomes-mitosis-meiosis.html"
+  },
+  {
+   "number": 9,
+   "part": 2,
+   "title": "Inheritance patterns",
+   "description": "Alleles, dominant and recessive explained at the level of molecules, sex-linked and mitochondrial inheritance, and why the same variant can affect people differently.",
+   "audio": "audio/09-inheritance-patterns.m4a?v=39ca9d65",
+   "seconds": 446.125,
+   "transcript": "transcripts/09-inheritance-patterns.html"
+  },
+  {
+   "number": 10,
+   "part": 2,
+   "title": "Complex traits",
+   "description": "Most traits depend on thousands of variants plus environment. What genome-wide association studies find, what polygenic scores can do, and what heritability does and does not mean.",
+   "audio": "audio/10-complex-traits.m4a?v=218fc75d",
+   "seconds": 436.3,
+   "transcript": "transcripts/10-complex-traits.html"
+  },
+  {
+   "number": 11,
+   "part": 2,
+   "title": "Populations and evolution",
+   "description": "How allele frequencies change through mutation, selection, drift and migration, and what human genetic variation shows about our history.",
+   "audio": "audio/11-populations-and-evolution.m4a?v=ddfcb4eb",
+   "seconds": 457.225,
+   "transcript": "transcripts/11-populations-and-evolution.html"
+  },
+  {
+   "number": 12,
+   "part": 3,
+   "title": "Gene switches: lessons from bacteria",
+   "description": "The lac operon as the simplest worked example of gene control, and the general principles it established.",
+   "audio": "audio/12-gene-switches-in-bacteria.m4a?v=e1051c61",
+   "seconds": 436.175,
+   "transcript": "transcripts/12-gene-switches-in-bacteria.html"
+  },
+  {
+   "number": 13,
+   "part": 3,
+   "title": "Enhancers and transcription factors",
+   "description": "How human genes are controlled: transcription factors, promoters, distant enhancers, DNA looping and combinatorial control.",
+   "audio": "audio/13-enhancers-and-transcription-factors.m4a?v=798b3cb1",
+   "seconds": 439.125,
+   "transcript": "transcripts/13-enhancers-and-transcription-factors.html"
+  },
+  {
+   "number": 14,
+   "part": 3,
+   "title": "From one cell to a body",
+   "description": "How a fertilised egg produces hundreds of cell types: signals, cascades of transcription factors, master regulators, and networks that lock a cell's identity in place.",
+   "audio": "audio/14-development.m4a?v=f3abef7f",
+   "seconds": 408.175,
+   "transcript": "transcripts/14-development.html"
+  },
+  {
+   "number": 15,
+   "part": 3,
+   "title": "Control after transcription",
+   "description": "MicroRNAs, RNA interference, long noncoding RNAs, and the control of splicing, translation and protein lifetime.",
+   "audio": "audio/15-rna-level-control.m4a?v=df633925",
+   "seconds": 449.525,
+   "transcript": "transcripts/15-rna-level-control.html"
+  },
+  {
+   "number": 16,
+   "part": 4,
+   "title": "Reading genomes",
+   "description": "How DNA sequencing works, from the Human Genome Project to cheap whole genomes and single cells, and how it is used in medicine.",
+   "audio": "audio/16-reading-genomes.m4a?v=61dd79f6",
+   "seconds": 417.525,
+   "transcript": "transcripts/16-reading-genomes.html"
+  },
+  {
+   "number": 17,
+   "part": 4,
+   "title": "Writing genomes: CRISPR and gene therapy",
+   "description": "Recombinant DNA, viral vectors, CRISPR, base and prime editing, the first approved gene-editing medicine, and the question of editing embryos.",
+   "audio": "audio/17-writing-genomes.m4a?v=1a88d1ad",
+   "seconds": 445.475,
+   "transcript": "transcripts/17-writing-genomes.html"
+  },
+  {
+   "number": 18,
+   "part": 5,
+   "title": "What epigenetics is",
+   "description": "Back to the opening question. Chromatin, nucleosomes, open and closed DNA, and a careful definition of epigenetics and what it is not.",
+   "audio": "audio/18-what-epigenetics-is.m4a?v=10dbe2a0",
+   "seconds": 426.075,
+   "transcript": "transcripts/18-what-epigenetics-is.html"
+  },
+  {
+   "number": 19,
+   "part": 5,
+   "title": "DNA methylation",
+   "description": "The methyl mark on cytosine: where it sits, how it silences genes, how it is copied when a cell divides, and how it is removed.",
+   "audio": "audio/19-dna-methylation.m4a?v=7f0af042",
+   "seconds": 452.85,
+   "transcript": "transcripts/19-dna-methylation.html"
+  },
+  {
+   "number": 20,
+   "part": 5,
+   "title": "Histone marks and chromatin states",
+   "description": "Acetylation and methylation of histones, the writers, readers and erasers, Polycomb, heterochromatin, and how these states persist.",
+   "audio": "audio/20-histone-marks-and-chromatin-states.m4a?v=fef5181d",
+   "seconds": 485.425,
+   "transcript": "transcripts/20-histone-marks-and-chromatin-states.html"
+  },
+  {
+   "number": 21,
+   "part": 5,
+   "title": "Epigenetic memory at work",
+   "description": "Three worked examples: X-chromosome inactivation, genomic imprinting, and the silencing of transposons.",
+   "audio": "audio/21-epigenetic-memory-at-work.m4a?v=ae49e28b",
+   "seconds": 445.7,
+   "transcript": "transcripts/21-epigenetic-memory-at-work.html"
+  },
+  {
+   "number": 22,
+   "part": 5,
+   "title": "Environment, inheritance and the limits of epigenetics",
+   "description": "What the environment can change in the epigenome, what the evidence says about passing marks to descendants, and how to tell findings from hype.",
+   "audio": "audio/22-environment-and-inheritance.m4a?v=210d5c80",
+   "seconds": 434.8,
+   "transcript": "transcripts/22-environment-and-inheritance.html"
+  },
+  {
+   "number": 23,
+   "part": 6,
+   "title": "Natural reprogramming",
+   "description": "How epigenetic marks are erased and rebuilt in the early embryo and the germline, and what cloning proved about the genome of a specialised cell.",
+   "audio": "audio/23-natural-reprogramming.m4a?v=36d9cebf",
+   "seconds": 443.75,
+   "transcript": "transcripts/23-natural-reprogramming.html"
+  },
+  {
+   "number": 24,
+   "part": 6,
+   "title": "Induced pluripotency: the Yamanaka factors",
+   "description": "How four transcription factors turn an adult cell back into a pluripotent stem cell, how the process works, and what induced pluripotent stem cells are used for.",
+   "audio": "audio/24-yamanaka-factors.m4a?v=bcd206aa",
+   "seconds": 453.025,
+   "transcript": "transcripts/24-yamanaka-factors.html"
+  },
+  {
+   "number": 25,
+   "part": 6,
+   "title": "Ageing and the epigenome",
+   "description": "How the epigenome changes with age, how epigenetic clocks work and what they may be measuring, and the competing explanations.",
+   "audio": "audio/25-ageing-and-the-epigenome.m4a?v=64b071d0",
+   "seconds": 462.275,
+   "transcript": "transcripts/25-ageing-and-the-epigenome.html"
+  },
+  {
+   "number": 26,
+   "part": 6,
+   "title": "Partial reprogramming and what comes next",
+   "description": "Using the Yamanaka factors briefly to reset cellular age without erasing identity: the evidence, the risks, the companies and trials, and a summary of the whole course.",
+   "audio": "audio/26-partial-reprogramming.m4a?v=2c220249",
+   "seconds": 455.275,
+   "transcript": "transcripts/26-partial-reprogramming.html"
+  }
+ ]
+}
