@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1d1631">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Genetics Short">
+  <title>Genetics by Ear: Short Course</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" type="image/png" href="icon-180.png">
+  <link rel="alternate" type="application/rss+xml" title="Genetics by Ear: Short Course" href="feed.xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="library">
+    <header>
+      <h1 id="course-title">Genetics by Ear: Short Course</h1>
+      <p id="course-subtitle"></p>
+      <p id="course-progress" aria-live="polite"></p>
+      <p class="companion">Want more depth? Each episode has a longer version, with the same number, in the
+        <a href="https://dicksonsam.github.io/genetics-audio-course/">full six-hour course</a>.</p>
+    </header>
+
+    <details id="podcast">
+      <summary>Listen in a podcast app</summary>
+      <p>A podcast app downloads episodes for offline listening and keeps your place. This page also remembers
+        where you stopped, but only in this browser on this device.</p>
+      <p><a id="apple-link" class="button" href="#">Open in Apple Podcasts</a></p>
+      <p>For any other app, choose "add by URL" and paste this address:</p>
+      <p class="feed-row">
+        <code id="feed-url"></code>
+        <button id="copy-feed" type="button">Copy</button>
+      </p>
+    </details>
+
+    <p id="load-error" role="alert" hidden></p>
+    <div id="episodes"></div>
+  </main>
+
+  <section id="transcript" aria-labelledby="transcript-title" hidden>
+    <header>
+      <button id="close-transcript" type="button">Back to episodes</button>
+      <h2 id="transcript-title"></h2>
+    </header>
+    <article id="transcript-body"></article>
+  </section>
+
+  <footer id="player" hidden>
+    <p id="now-playing"></p>
+    <div class="seek-row">
+      <span id="elapsed">0:00</span>
+      <input id="seek" type="range" min="0" max="0" step="1" value="0" aria-label="Position in episode">
+      <span id="remaining">0:00</span>
+    </div>
+    <div class="controls">
+      <button id="speed" type="button" aria-label="Playback speed">1×</button>
+      <button id="back" type="button" aria-label="Back 15 seconds">−15</button>
+      <button id="play" type="button" class="primary" aria-label="Play">Play</button>
+      <button id="forward" type="button" aria-label="Forward 30 seconds">+30</button>
+      <button id="show-transcript" type="button" aria-label="Show transcript">Text</button>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+# Course definition: the single source of truth for episode order, titles and feed descriptions.
+# Episode text lives in episodes/<number>-<slug>.md.
+
+[course]
+title = "Genetics by Ear: Short Course"
+subtitle = "The same course from DNA to epigenetic reprogramming, in half the time"
+description = "A three-hour audio course in genetics for a curious adult: 26 episodes of about seven minutes, ordered for understanding rather than by history. It covers the same ground as the six-hour Genetics by Ear in less depth. It starts with DNA and how genes are read, moves through inheritance, gene regulation and genome technology, and ends with epigenetics, the Yamanaka factors and partial reprogramming."
+author = "Genetics by Ear"
+language = "en-gb"
+# Public address of the published site. Feed and audio URLs are built from it.
+base_url = "https://dicksonsam.github.io/genetics-audio-course-short/"
+# Episodes are dated one minute apart from this date (UTC) so podcast apps keep them in order.
+first_published = "2026-12-13"
+
+[voice]
+name = "af_heart"
+speed = 1.0
+seed = 20261129
+
+[[part]]
+number = 1
+title = "The molecular basics"
+
+[[part]]
+number = 2
+title = "Variation and inheritance"
+
+[[part]]
+number = 3
+title = "Gene regulation"
+
+[[part]]
+number = 4
+title = "Reading and writing genomes"
+
+[[part]]
+number = 5
+title = "Epigenetics"
+
+[[part]]
+number = 6
+title = "Reprogramming"
+
+[[episode]]
+number = 1
+part = 1
+slug = "same-genome-different-cells"
+title = "Same genome, different cells"
+description = "The question that organises the course: every cell carries the same DNA, so why are cells so different? Plus what a genome, a gene and a protein are, and a map of the six parts."
+
+[[episode]]
+number = 2
+part = 1
+slug = "dna-the-molecule"
+title = "DNA: the molecule"
+description = "What DNA is made of, how the two strands pair, why that makes it copyable, and how three billion base pairs are organised into chromosomes."
+
+[[episode]]
+number = 3
+part = 1
+slug = "copying-dna"
+title = "Copying DNA"
+description = "How a cell replicates its genome before dividing: the enzymes involved, why one strand is copied in pieces, how errors are caught, and the problem at chromosome ends."
+
+[[episode]]
+number = 4
+part = 1
+slug = "transcription"
+title = "Reading a gene: transcription"
+description = "How a gene is copied into RNA: promoters, RNA polymerase, and the capping, splicing and tailing that turn a raw transcript into messenger RNA."
+
+[[episode]]
+number = 5
+part = 1
+slug = "translation"
+title = "Building a protein: translation"
+description = "The genetic code, transfer RNA and the ribosome: how a sequence of bases becomes a chain of amino acids, and what proteins then do."
+
+[[episode]]
+number = 6
+part = 1
+slug = "what-a-gene-is"
+title = "What a gene is, and what the rest of the genome does"
+description = "Exons, introns and alternative splicing, genes that never make protein, and the 98 percent of the genome that is not coding sequence."
+
+[[episode]]
+number = 7
+part = 2
+slug = "mutations"
+title = "Mutations"
+description = "The kinds of change DNA undergoes, what causes them, how cells repair damage, and why most mutations do nothing while a few matter a great deal."
+
+[[episode]]
+number = 8
+part = 2
+slug = "chromosomes-mitosis-meiosis"
+title = "Chromosomes, mitosis and meiosis"
+description = "How chromosomes are shared out when body cells divide, and how meiosis halves and shuffles the genome to make eggs and sperm."
+
+[[episode]]
+number = 9
+part = 2
+slug = "inheritance-patterns"
+title = "Inheritance patterns"
+description = "Alleles, dominant and recessive explained at the level of molecules, sex-linked and mitochondrial inheritance, and why the same variant can affect people differently."
+
+[[episode]]
+number = 10
+part = 2
+slug = "complex-traits"
+title = "Complex traits"
+description = "Most traits depend on thousands of variants plus environment. What genome-wide association studies find, what polygenic scores can do, and what heritability does and does not mean."
+
+[[episode]]
+number = 11
+part = 2
+slug = "populations-and-evolution"
+title = "Populations and evolution"
+description = "How allele frequencies change through mutation, selection, drift and migration, and what human genetic variation shows about our history."
+
+[[episode]]
+number = 12
+part = 3
+slug = "gene-switches-in-bacteria"
+title = "Gene switches: lessons from bacteria"
+description = "The lac operon as the simplest worked example of gene control, and the general principles it established."
+
+[[episode]]
+number = 13
+part = 3
+slug = "enhancers-and-transcription-factors"
+title = "Enhancers and transcription factors"
+description = "How human genes are controlled: transcription factors, promoters, distant enhancers, DNA looping and combinatorial control."
+
+[[episode]]
+number = 14
+part = 3
+slug = "development"
+title = "From one cell to a body"
+description = "How a fertilised egg produces hundreds of cell types: signals, cascades of transcription factors, master regulators, and networks that lock a cell's identity in place."
+
+[[episode]]
+number = 15
+part = 3
+slug = "rna-level-control"
+title = "Control after transcription"
+description = "MicroRNAs, RNA interference, long noncoding RNAs, and the control of splicing, translation and protein lifetime."
+
+[[episode]]
+number = 16
+part = 4
+slug = "reading-genomes"
+title = "Reading genomes"
+description = "How DNA sequencing works, from the Human Genome Project to cheap whole genomes and single cells, and how it is used in medicine."
+
+[[episode]]
+number = 17
+part = 4
+slug = "writing-genomes"
+title = "Writing genomes: CRISPR and gene therapy"
+description = "Recombinant DNA, viral vectors, CRISPR, base and prime editing, the first approved gene-editing medicine, and the question of editing embryos."
+
+[[episode]]
+number = 18
+part = 5
+slug = "what-epigenetics-is"
+title = "What epigenetics is"
+description = "Back to the opening question. Chromatin, nucleosomes, open and closed DNA, and a careful definition of epigenetics and what it is not."
+
+[[episode]]
+number = 19
+part = 5
+slug = "dna-methylation"
+title = "DNA methylation"
+description = "The methyl mark on cytosine: where it sits, how it silences genes, how it is copied when a cell divides, and how it is removed."
+
+[[episode]]
+number = 20
+part = 5
+slug = "histone-marks-and-chromatin-states"
+title = "Histone marks and chromatin states"
+description = "Acetylation and methylation of histones, the writers, readers and erasers, Polycomb, heterochromatin, and how these states persist."
+
+[[episode]]
+number = 21
+part = 5
+slug = "epigenetic-memory-at-work"
+title = "Epigenetic memory at work"
+description = "Three worked examples: X-chromosome inactivation, genomic imprinting, and the silencing of transposons."
+
+[[episode]]
+number = 22
+part = 5
+slug = "environment-and-inheritance"
+title = "Environment, inheritance and the limits of epigenetics"
+description = "What the environment can change in the epigenome, what the evidence says about passing marks to descendants, and how to tell findings from hype."
+
+[[episode]]
+number = 23
+part = 6
+slug = "natural-reprogramming"
+title = "Natural reprogramming"
+description = "How epigenetic marks are erased and rebuilt in the early embryo and the germline, and what cloning proved about the genome of a specialised cell."
+
+[[episode]]
+number = 24
+part = 6
+slug = "yamanaka-factors"
+title = "Induced pluripotency: the Yamanaka factors"
+description = "How four transcription factors turn an adult cell back into a pluripotent stem cell, how the process works, and what induced pluripotent stem cells are used for."
+
+[[episode]]
+number = 25
+part = 6
+slug = "ageing-and-the-epigenome"
+title = "Ageing and the epigenome"
+description = "How the epigenome changes with age, how epigenetic clocks work and what they may be measuring, and the competing explanations."
+
+[[episode]]
+number = 26
+part = 6
+slug = "partial-reprogramming"
+title = "Partial reprogramming and what comes next"
+description = "Using the Yamanaka factors briefly to reset cellular age without erasing identity: the evidence, the risks, the companies and trials, and a summary of the whole course."
